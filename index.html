@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover affordable DIY projects, home improvement ideas and inspiration with HomeHub.">
+    <title>HomeHub | Your Home, Your Ideas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="#home">Home<span>Hub.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="main-nav">
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#projects">Projects</a>
+                <a href="#saved">Saved</a>
+                <a href="#share" class="nav-button">Share an Idea</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">WELCOME TO HOMEHUB</span>
+                <h1>Make your home<br>feel more like <span>you.</span></h1>
+                <p>Discover creative ideas, affordable DIY projects and inspiration from a community that loves making homes better.</p>
+                <a href="#projects" class="primary-button">Explore Projects →</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000"
+                     alt="Beautiful modern living room">
+            </div>
+        </section>
+
+        <section class="section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">FIND YOUR INSPIRATION</span>
+                    <h2>Explore Categories</h2>
+                </div>
+                <p>Find ideas for every corner of your home.</p>
+            </div>
+            <div id="category-list" class="category-list"></div>
+        </section>
+
+        <section class="section projects-section" id="projects">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">IDEAS TO GET YOU STARTED</span>
+                    <h2>Popular Home Projects</h2>
+                </div>
+                <p>Simple ideas. Beautiful results.</p>
+            </div>
+
+            <input type="search" id="search-input"
+                   class="search-input"
+                   placeholder="Search projects, ideas or categories..."
+                   aria-label="Search home projects">
+
+            <div id="project-list" class="project-grid"></div>
+            <p id="no-results" class="empty-message" hidden>No projects found. Try another search.</p>
+
+            <div id="details-area" class="details-area" aria-live="polite"></div>
+        </section>
+
+        <section class="section saved-section" id="saved">
+            <span class="eyebrow">YOUR PERSONAL COLLECTION</span>
+            <h2>Saved Projects</h2>
+            <div id="saved-area" class="saved-list"></div>
+        </section>
+
+        <section class="share-section" id="share">
+            <div>
+                <span class="eyebrow">BE PART OF THE COMMUNITY</span>
+                <h2>Have a great home idea?</h2>
+                <p>Share your creativity and inspire someone else's next project.</p>
+            </div>
+
+            <form id="tip-form">
+                <label for="tip-title">Idea title</label>
+                <input type="text" id="tip-title"
+                       placeholder="e.g. My budget bedroom makeover"
+                       maxlength="70" required>
+
+                <label for="tip-description">Tell us about your idea</label>
+                <textarea id="tip-description"
+                          placeholder="Describe your project..."
+                          maxlength="500" required></textarea>
+
+                <button type="submit" class="primary-button">Share My Idea</button>
+                <p id="submission-message" role="status"></p>
+            </form>
+        </section>
+
+        <section class="safety-note">
+            <strong>DIY Safety Reminder</strong>
+            <p>Always follow safety guidance. Gas, electrical and structural work should be carried out by appropriately qualified professionals.</p>
+        </section>
+    </main>
+
+    <footer>
+        <a class="logo footer-logo" href="#home">Home<span>Hub.</span></a>
+        <p>Your home. Your ideas. Your community.</p>
+        <p class="copyright">Student prototype · Demonstration project · 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
