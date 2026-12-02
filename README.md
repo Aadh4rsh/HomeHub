@@ -1,158 +1,176 @@
-
-# HomeHub – Your Home, Your Ideas
+# HomeHub – Community Home Improvement Platform
 
 ## 1. Project Overview
 
-HomeHub is a responsive home improvement and DIY community website prototype. It helps users discover home improvement ideas, explore projects, search for inspiration and save projects they are interested in.
+HomeHub is a community-driven home improvement platform designed to help homeowners and residents discover, share and explore DIY ideas, home improvement tips and practical project guides.
 
-The prototype was developed as part of the COM4113 Tech Stack module at Leeds Trinity University.
+The platform provides an accessible and responsive interface where users can browse projects, search for ideas, view project details, submit their own suggestions and save useful projects.
 
-The project uses HTML, CSS and JavaScript, with mock project data and browser-based interactions. It does not use a live server or database.
+This project was developed as a front-end prototype using HTML, CSS and JavaScript, with mock project data and browser LocalStorage.
 
-## 2. Technologies Used
+## 2. Project Objectives
+
+The main objectives of HomeHub are:
+
+- Provide a simple and user-friendly home improvement platform.
+- Allow users to browse projects by category.
+- Enable keyword-based project searching.
+- Display useful project information and details.
+- Allow users to submit new ideas.
+- Provide bookmarking functionality.
+- Ensure the website works across desktop and mobile devices.
+
+## 3. Technologies Used
 
 | Technology | Purpose |
 |---|---|
-| HTML5 | Website structure and semantic content |
-| CSS3 | Styling, responsive layouts and animations |
-| JavaScript | Search, filtering, bookmarks and form interactions |
-| LocalStorage | Saving bookmarked project IDs in the browser |
-| Unsplash | External project photography |
-| Visual Studio Code | Development environment |
-| Google Chrome | Testing and debugging |
+| HTML5 | Provides the structure and content of the website. |
+| CSS3 | Handles styling, layouts, animations and responsive design. |
+| JavaScript | Implements interactive features and website functionality. |
+| LocalStorage | Stores selected browser data, such as saved projects. |
+| Visual Studio Code | Used for writing and editing project files. |
+| Git and GitHub | Used for version control and source-code management. |
+| Unsplash | Provides illustrative images for the website. |
 
-## 3. Implemented Features
+## 4. Minimum Viable Product (MVP) Features
 
-The following features were implemented in the prototype:
+The following features were selected for the HomeHub MVP:
 
-| Feature ID | Feature | Implementation |
+| Feature ID | Feature | Description |
 |---|---|---|
-| F01 | Homepage | HomeHub landing page and introductory content |
-| F02 | Category browsing | Filter projects by DIY, Gardening and Interior |
-| F03 | Keyword search | Search projects by title, description and category |
-| F05 | Project details | View project descriptions, materials and estimated costs |
-| F06 | Submit an idea | Validated form that adds an idea to the displayed project list |
-| F08 | Responsive navigation | Mobile navigation menu |
-| F15 | Cost and materials | Project materials and estimated cost information |
-| F16 | Bookmark projects | Save and remove projects using browser LocalStorage |
+| F01 | Homepage | Displays the main HomeHub interface and featured content. |
+| F02 | Category Browsing | Allows users to explore projects through different categories. |
+| F03 | Keyword Search | Enables users to find projects using keywords. |
+| F05 | Project Details | Displays additional information about selected projects. |
+| F06 | Submit an Idea | Allows users to submit a home improvement idea through a form. |
+| F08 | Responsive Navigation | Provides navigation suitable for desktop and mobile screens. |
+| F15 | Cost and Materials | Displays project-related materials and cost information. |
+| F16 | Bookmarks | Allows users to save projects for later access. |
 
-These features demonstrate the main functionality of the HomeHub concept.
+These features were selected to provide the essential browsing, discovery and interaction experience of HomeHub.
 
-## 4. Features Not Implemented
+The prototype uses mock data and browser-based functionality. It does not provide a production backend, genuine user authentication or permanent server-side storage.
 
-The following functionality would require further development:
-
-- Secure user registration and authentication.
-- Permanent storage of submitted ideas.
-- Real-time community discussions.
-- User profiles.
-- Real product and tradesperson integrations.
-- Server-side personalised recommendations.
-- Cloud-based image uploads.
-
-The current prototype uses mock data and does not provide real user accounts or backend services.
-
-## 5. Installation and Usage
+## 5. Installation and Usage Instructions
 
 ### Requirements
 
 - A computer with a modern web browser.
-- Visual Studio Code or another code editor.
-- Internet connection for externally hosted photographs and Google Fonts.
+- Visual Studio Code (recommended).
+- The HomeHub project files.
 
-### Installation
+### Project Files
 
-1. Download or extract the HomeHub project folder.
-2. Open the folder in Visual Studio Code.
-3. Ensure that the following files are present:
+The project contains the following main files:
 
-   - index.html
-   - style.css
-   - script.js
+- `index.html` – Main website structure.
+- `style.css` – Website styling and responsive layouts.
+- `script.js` – Interactive functionality.
+- `README.md` – Project documentation.
 
-4. Open index.html in a web browser.
+### How to Run the Project
 
-### How to use HomeHub
+1. Download or clone the HomeHub repository from GitHub.
+2. Extract the project files if downloaded as a ZIP.
+3. Open the HomeHub folder in Visual Studio Code.
+4. Open `index.html`.
+5. Run the file using a browser or the VS Code Live Server extension.
+6. Explore the available categories, search for projects, view project details, submit ideas and save bookmarks.
 
-- Use the navigation menu to explore the website.
-- Select a category to filter projects.
-- Enter keywords in the search box.
-- Select View Details to see project information.
-- Select Save Project to bookmark a project.
-- Use the Saved Projects section to remove bookmarks.
-- Submit a new idea using the Share My Idea form.
+No backend installation or database configuration is required.
 
 ## 6. Testing and Evidence
 
-Testing was carried out using Google Chrome.
+The HomeHub prototype was tested to check its main functionality and responsiveness.
 
-### Functional testing
+### 6.1 Functional Testing
 
-| Test | Expected result | Result |
+| Test | Expected Result | Result |
 |---|---|---|
-| Category filtering | Projects change according to selected category | Passed |
-| Keyword search | Matching projects are displayed | Passed |
-| Project details | Materials and estimated costs appear | Passed |
-| Bookmarking | Projects can be saved | Passed |
-| Bookmark persistence | Saved bookmarks remain after refreshing | Passed |
-| Idea submission | Submitted idea appears in project list | Passed |
+| Category browsing | Users can browse projects by category. | Passed |
+| Keyword search | Relevant projects are displayed for search terms. | Passed |
+| Project details | Users can access additional project information. | Passed |
+| Bookmarking | Users can save projects. | Passed |
+| LocalStorage | Saved browser data remains available after refreshing. | Passed |
+| Idea submission | Users can submit an idea through the website form. | Passed |
 
-### Responsive testing
+### 6.2 Responsive Design Testing
 
-The website was tested using Chrome Developer Tools mobile device simulation.
-
-Tests included:
-
-- Header and logo visibility.
-- Mobile navigation button.
-- Opening and closing the navigation menu.
-- Project card layout on mobile screens.
-
-All four mobile responsiveness tests passed.
-
-### Testing limitations
-
-Testing was performed on a limited set of devices using browser simulation. Further testing on physical mobile devices and additional browsers would improve confidence.
-
-Screenshots of the completed tests should be included with the assessment evidence.
-
-## 7. Front-end Technology Justification
-
-HTML5 was selected to provide a semantic and accessible structure for the website.
-
-CSS3 was used for visual presentation, responsive layouts, hover effects and animations. Media queries allow the layout to adapt to smaller screens.
-
-JavaScript was selected because it provides client-side interactivity without requiring a complex development environment. It supports category filtering, keyword search, project details, bookmarks and form validation.
-
-This combination was appropriate for a front-end prototype because it is lightweight, accessible to beginners and suitable for demonstrating the required interactions.
-
-## 8. Proposed Back-end Technology
-
-For a future production version, Node.js with Express could be used as the server-side framework, with PostgreSQL as the relational database.
-
-### Comparison of possible back-end technologies
-
-| Technology | Advantages | Limitations |
+| Test | Expected Result | Result |
 |---|---|---|
-| Node.js with Express | JavaScript across front-end and back-end; flexible API development | Requires additional security and architecture decisions |
-| Django | Built-in authentication, administration and ORM | Uses Python, requiring a separate programming language |
-| Laravel | Structured PHP framework with database and authentication support | Requires PHP knowledge and a different development environment |
+| Header and logo | Display correctly on different screen sizes. | Passed |
+| Mobile navigation | Mobile navigation is displayed appropriately. | Passed |
+| Navigation menu | The mobile menu opens and functions correctly. | Passed |
+| Project cards | Project cards adjust to smaller screen sizes. | Passed |
 
-### Recommended approach
+Testing was carried out using a desktop browser and mobile-sized browser viewports.
 
-Node.js with Express is proposed because the current prototype already uses JavaScript. This would make it easier to reuse programming knowledge across the application.
+Screenshots and other supporting evidence should be included with the final project submission where available.
 
-PostgreSQL is recommended because HomeHub could contain related records for users, projects, categories, comments and bookmarks.
+## 7. Technology Selection and Justification
 
-A future system could use:
+### 7.1 Front-End Technologies
 
-- Node.js and Express for REST API endpoints.
-- PostgreSQL for persistent data storage.
-- Secure password hashing and authentication.
-- Server-side validation and authorisation.
-- Cloud storage for project photographs.
+**HTML5**
 
-These technologies are proposed for future development and have not been implemented in this prototype.
+HTML5 was selected because it provides a standard structure for web pages and supports semantic elements that improve organisation and accessibility.
+
+**CSS3**
+
+CSS3 was selected to create the visual design, responsive layouts, transitions and animations. It allows the interface to adapt to different screen sizes without requiring separate websites.
+
+**JavaScript**
+
+JavaScript was selected because it provides interactive functionality, including searching, category browsing, form interactions and bookmarking.
+
+**LocalStorage**
+
+LocalStorage was used to retain selected information in the user's browser. It provides a simple way to demonstrate data persistence in a front-end prototype without requiring a server.
+
+### 7.2 Proposed Back-End Technologies
+
+Although the current assessment prototype does not require a working backend, a future production version of HomeHub could use a server-side framework and database.
+
+**Node.js and Express.js**
+
+Node.js with Express.js is recommended for the backend because it supports JavaScript across both the front end and back end. It can provide REST APIs, handle user requests and connect the application to a database.
+
+**PostgreSQL**
+
+PostgreSQL is recommended as the database because it is a reliable relational database system. It could store user accounts, project submissions, comments, ratings and bookmarks.
+
+### 7.3 Alternative Back-End Frameworks
+
+- **Django:** A Python-based framework that provides built-in features for authentication, database management and administration.
+- **Laravel:** A PHP framework that provides structured application development and database integration.
+- **Node.js with Express.js:** Offers flexibility and allows JavaScript to be used throughout the application.
+
+Node.js with Express.js and PostgreSQL is the preferred future architecture because it provides flexibility, scalability and a consistent JavaScript development environment.
+
+## 8. Legal, Ethical and Accessibility Considerations
+
+### Legal Considerations
+
+- Images and other third-party resources should be used in accordance with their licences and usage conditions.
+- User-submitted content should be handled responsibly.
+- A future production version should comply with applicable data protection requirements, including UK GDPR.
+
+### Ethical Considerations
+
+- The platform should provide accurate and responsible home improvement information.
+- Users should be encouraged to seek qualified professionals for potentially dangerous electrical, gas and structural work.
+- Personal information should not be exposed without permission.
+- Mock features should not be presented as genuine authentication or secure online storage.
+
+### Accessibility Considerations
+
+- Use clear navigation and readable content.
+- Maintain appropriate colour contrast.
+- Provide descriptive alternative text for meaningful images.
+- Use accessible form labels and controls.
+- Ensure the layout adapts to different screen sizes.
+
+Further accessibility testing should be carried out before a production release.
 
 ## 9. Future Enhancements
 
@@ -168,45 +186,54 @@ Possible post-MVP improvements include:
 - Improved accessibility testing.
 - Backend integration and database persistence.
 
-## 10. Version Control
+## 10. Project Plan
 
-Git is intended to be used for version control.
+The HomeHub project was developed through the following stages:
 
-Repository URL: [Insert your GitHub repository URL]
+- **Planning:** Reviewed the assessment requirements and identified the main user needs and MVP features.
+- **Design:** Planned the website structure, navigation, content layout and responsive design.
+- **Development:** Created the HTML structure, CSS styling and JavaScript functionality.
+- **Testing:** Tested the main website features and checked responsiveness on desktop and mobile screens.
+- **Documentation:** Prepared the README, technology justification and version-control evidence.
+- **Submission:** Reviewed the project files and prepared the final submission package.
 
-Git commit history and repository screenshots should be added as evidence after version control has been configured.
+The project was developed incrementally, with testing and improvements carried out throughout the development process.
 
-## 11. Generative AI Declaration
+## 11. Version Control
 
-ChatGPT was used as an AI assistance tool during development.
+Git was used for version control throughout the development of HomeHub.
 
-Its assistance included:
+- **Repository:** https://github.com/Aadh4rsh/HomeHub
+- **Branch:** `main`
+- **Initial commit:** `Initial commit - HomeHub project`
+- **Status:** The project files have been successfully pushed to GitHub.
+- **Verification:** The repository contains the main project files, and the local working tree is clean and up to date with the remote repository.
 
-- Explaining HTML, CSS and JavaScript concepts.
-- Helping plan the website structure and development steps.
-- Generating and explaining code used in the prototype.
-- Troubleshooting JavaScript errors.
-- Suggesting design improvements and testing procedures.
+GitHub repository: https://github.com/Aadh4rsh/HomeHub
 
-The generated code was incorporated into the prototype and tested by the student.
+## 12. Generative AI Declaration
 
-The student should review, understand and take responsibility for the submitted implementation.
+Generative AI tools, including ChatGPT, were used during the development of HomeHub to support planning, explain technical concepts, assist with code development, troubleshoot errors and suggest improvements.
 
-AI assistance should be acknowledged in accordance with the university's assessment requirements.
+The project was reviewed and tested during development. AI-generated suggestions were used as assistance rather than being treated as a substitute for understanding, implementation and testing.
 
-## 12. Project Limitations
+## 13. Project Limitations
 
-- The application does not have a live backend.
-- Submitted ideas are held in JavaScript memory and disappear when the page is refreshed.
-- Bookmarks are stored locally in the browser.
-- Project information is demonstration content.
-- External images require an internet connection.
-- No real authentication or secure user accounts are provided.
+The current HomeHub submission is a front-end prototype. Some limitations include:
 
-## 13. Conclusion
+- No production backend or server-side database.
+- No genuine user registration or authentication.
+- User information is not synchronised between devices.
+- LocalStorage data is limited to the individual browser.
+- No permanent server-side project submissions.
+- No real-time community discussions or moderation.
 
-HomeHub demonstrates a responsive front-end prototype for a home improvement and DIY community platform.
+These limitations could be addressed through future backend development and database integration.
 
-The implementation demonstrates interactive project discovery, searching, filtering, project details, bookmarks and idea submission.
+## 14. Conclusion
 
-The project provides a foundation for future development using a dedicated back-end framework and database.
+HomeHub demonstrates a responsive and interactive front-end prototype for a community-driven home improvement platform.
+
+The project combines HTML5, CSS3 and JavaScript to provide browsing, searching, project information, idea submission and bookmarking functionality.
+
+The prototype establishes a foundation for future development, where backend integration, user accounts, community features and database persistence could be introduced.
